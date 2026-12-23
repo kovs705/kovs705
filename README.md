@@ -20,6 +20,9 @@ CEO | Happy dad | Apple platforms developer | average Nintendo enjoyer | microco
  - <img src="Resources/MDEdittttor.png" alt="MDEdittttor Library" width="28" style="vertical-align:center; margin-right:5px;"> [MDEdittttor](https://github.com/kovs705/MDEdittttor) - Markdown Editor Package (UIKit/SwiftUI)
  - <img src="Resources/Paperize.png" alt="Paperize Library" width="28" style="vertical-align:center; margin-right:5px;"> [Paperize](https://github.com/kovs705/Paperize) - Make any ios app look like it's on an e-ink display (UIKit/SwiftUI)
 
+🚀 **React Native packages:**
+- [Peel](https://github.com/kovs705/Peel) - Add a sheet of transparent, peelable film over a card, photo, button or other view
+
 📚 **My articles:**
  - Abstraction in Swift, comparison with Kotlin - [ENG](https://dev.to/kovs705/abstraction-in-swift-a-comparative-look-at-kotlin-and-swift-4ole), [RU](https://habr.com/ru/articles/782834/)
 
